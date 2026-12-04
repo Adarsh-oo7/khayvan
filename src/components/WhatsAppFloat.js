@@ -9,7 +9,7 @@ export default function WhatsAppFloat() {
       rel="noopener noreferrer"
       aria-label="Chat with Khaythub on WhatsApp"
       title="Chat with us on WhatsApp"
-      className="fixed bottom-5 right-5 z-40 inline-flex items-center justify-center w-12 h-12 rounded-md bg-[#d4af37] text-[#070709] shadow-lg border border-[#f7e7be]/40 hover:bg-[#c9b06b] transition-colors"
+      className="fixed bottom-5 right-5 z-40 inline-flex items-center justify-center w-12 h-12 rounded-md bg-[#862f46] text-[#f2e8d8] shadow-lg border border-[#cd7786]/40 hover:bg-[#351a24] transition-colors"
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -23,4 +23,3 @@ export default function WhatsAppFloat() {
     </a>
   );
 }
-

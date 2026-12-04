@@ -1,13 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="8" fill="#070709" />
-  <circle cx="16" cy="16" r="13" stroke="#d4af37" stroke-width="1.2" stroke-opacity="0.6" />
-  <path d="M16 6L17.5 13.5L25 15L17.5 16.5L16 24L14.5 16.5L7 15L14.5 13.5L16 6Z" fill="url(#goldGrad)" />
-  <defs>
-    <linearGradient id="goldGrad" x1="7" y1="6" x2="25" y2="24" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fff4d0" />
-      <stop offset="0.5" stop-color="#d4af37" />
-      <stop offset="1" stop-color="#aa771c" />
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <title>KhaytHUB small icon</title>
+  <rect width="160" height="160" rx="30" fill="#862f46"/>
+  <ellipse cx="80" cy="80" rx="48" ry="63" fill="none" stroke="#f2e8d8" stroke-width="7"/>
+  <path transform="translate(-206 -221) scale(.85)" d="M314 321L324 309Q329 328 338 353Q342 327 345 301L355 295L343 357Q351 365 370 369L366 379Q346 372 337 364Q336 396 320 407Q313 412 304 413L303 404Q322 399 326 383Q330 368 324 351Z" fill="#f2e8d8"/>
 </svg>
-

@@ -87,16 +87,16 @@ export default function CheckoutModal({ isOpen, onClose, items, total }) {
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 bg-[#351a24]/60 backdrop-blur-sm flex items-center justify-center p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="checkout-modal-title"
     >
-      <div className="w-full max-w-lg bg-[#121118] border border-[#d4af37]/40 rounded-md shadow-2xl overflow-hidden">
-        <div className="px-6 py-4 border-b border-[#d4af37]/20 flex items-center justify-between">
+      <div className="w-full max-w-lg bg-[#fcf7f0] border border-[#862f46]/30 rounded-md shadow-2xl overflow-hidden">
+        <div className="px-6 py-4 bg-[#862f46] text-[#f2e8d8] flex items-center justify-between">
           <h2
             id="checkout-modal-title"
-            className="font-serif text-xl text-[#f4f4f5] tracking-wide"
+            className="font-serif text-xl tracking-wide"
           >
             WhatsApp Order Checkout
           </h2>
@@ -104,7 +104,7 @@ export default function CheckoutModal({ isOpen, onClose, items, total }) {
             type="button"
             onClick={onClose}
             aria-label="Close checkout form"
-            className="text-zinc-400 hover:text-[#d4af37] p-1"
+            className="text-[#f2e8d8]/80 hover:text-white p-1"
           >
             <X className="w-5 h-5" />
           </button>
@@ -114,7 +114,7 @@ export default function CheckoutModal({ isOpen, onClose, items, total }) {
           <div>
             <label
               htmlFor="checkout-name"
-              className="block text-xs uppercase tracking-[0.14em] text-zinc-300 mb-1.5"
+              className="block text-xs uppercase tracking-[0.14em] text-[#351a24] font-medium mb-1.5"
             >
               Customer Name *
             </label>
@@ -125,17 +125,17 @@ export default function CheckoutModal({ isOpen, onClose, items, total }) {
               value={formData.name}
               onChange={handleChange}
               placeholder="Your full name"
-              className="w-full px-3.5 py-2.5 rounded-md bg-[#070709] border border-[#d4af37]/25 text-sm text-[#f4f4f5] placeholder:text-zinc-500 focus:outline-none focus:border-[#d4af37]"
+              className="w-full px-3.5 py-2.5 rounded-md bg-white border border-[#862f46]/25 text-sm text-[#351a24] placeholder:text-[#351a24]/45 focus:outline-none focus:border-[#862f46]"
             />
             {errors.name && (
-              <p className="mt-1 text-xs text-red-400">{errors.name}</p>
+              <p className="mt-1 text-xs text-red-700">{errors.name}</p>
             )}
           </div>
 
           <div>
             <label
               htmlFor="checkout-phone"
-              className="block text-xs uppercase tracking-[0.14em] text-zinc-300 mb-1.5"
+              className="block text-xs uppercase tracking-[0.14em] text-[#351a24] font-medium mb-1.5"
             >
               Phone Number *
             </label>
@@ -146,17 +146,17 @@ export default function CheckoutModal({ isOpen, onClose, items, total }) {
               value={formData.phone}
               onChange={handleChange}
               placeholder="+91 98765 43210"
-              className="w-full px-3.5 py-2.5 rounded-md bg-[#070709] border border-[#d4af37]/25 text-sm text-[#f4f4f5] placeholder:text-zinc-500 focus:outline-none focus:border-[#d4af37]"
+              className="w-full px-3.5 py-2.5 rounded-md bg-white border border-[#862f46]/25 text-sm text-[#351a24] placeholder:text-[#351a24]/45 focus:outline-none focus:border-[#862f46]"
             />
             {errors.phone && (
-              <p className="mt-1 text-xs text-red-400">{errors.phone}</p>
+              <p className="mt-1 text-xs text-red-700">{errors.phone}</p>
             )}
           </div>
 
           <div>
             <label
               htmlFor="checkout-address"
-              className="block text-xs uppercase tracking-[0.14em] text-zinc-300 mb-1.5"
+              className="block text-xs uppercase tracking-[0.14em] text-[#351a24] font-medium mb-1.5"
             >
               Delivery Address *
             </label>
@@ -167,17 +167,17 @@ export default function CheckoutModal({ isOpen, onClose, items, total }) {
               value={formData.address}
               onChange={handleChange}
               placeholder="House/Flat no., Street, City, State, PIN Code"
-              className="w-full px-3.5 py-2.5 rounded-md bg-[#070709] border border-[#d4af37]/25 text-sm text-[#f4f4f5] placeholder:text-zinc-500 focus:outline-none focus:border-[#d4af37]"
+              className="w-full px-3.5 py-2.5 rounded-md bg-white border border-[#862f46]/25 text-sm text-[#351a24] placeholder:text-[#351a24]/45 focus:outline-none focus:border-[#862f46]"
             />
             {errors.address && (
-              <p className="mt-1 text-xs text-red-400">{errors.address}</p>
+              <p className="mt-1 text-xs text-red-700">{errors.address}</p>
             )}
           </div>
 
           <div>
             <label
               htmlFor="checkout-email"
-              className="block text-xs uppercase tracking-[0.14em] text-zinc-300 mb-1.5"
+              className="block text-xs uppercase tracking-[0.14em] text-[#351a24] font-medium mb-1.5"
             >
               Email (Optional)
             </label>
@@ -188,24 +188,24 @@ export default function CheckoutModal({ isOpen, onClose, items, total }) {
               value={formData.email}
               onChange={handleChange}
               placeholder="you@example.com"
-              className="w-full px-3.5 py-2.5 rounded-md bg-[#070709] border border-[#d4af37]/25 text-sm text-[#f4f4f5] placeholder:text-zinc-500 focus:outline-none focus:border-[#d4af37]"
+              className="w-full px-3.5 py-2.5 rounded-md bg-white border border-[#862f46]/25 text-sm text-[#351a24] placeholder:text-[#351a24]/45 focus:outline-none focus:border-[#862f46]"
             />
             {errors.email && (
-              <p className="mt-1 text-xs text-red-400">{errors.email}</p>
+              <p className="mt-1 text-xs text-red-700">{errors.email}</p>
             )}
           </div>
 
-          <div className="pt-2 border-t border-[#d4af37]/15 flex items-center justify-between text-sm">
-            <span className="text-zinc-400">
+          <div className="pt-2 border-t border-[#862f46]/15 flex items-center justify-between text-sm">
+            <span className="text-[#351a24]/75">
               Total ({items.reduce((sum, i) => sum + i.quantity, 0)} items)
             </span>
-            <span className="text-base font-semibold text-[#d4af37]">
+            <span className="text-base font-semibold text-[#862f46]">
               {formatPrice(total)}
             </span>
           </div>
 
           {launchedUrl && (
-            <div className="p-3 rounded-md bg-[#070709] border border-[#d4af37]/30 text-xs text-zinc-300 leading-relaxed">
+            <div className="p-3 rounded-md bg-[#f2e8d8] border border-[#862f46]/25 text-xs text-[#351a24] leading-relaxed">
               Your order summary has been prepared for WhatsApp. Please send the
               message in WhatsApp so our team can assist you. If WhatsApp did
               not open automatically,{" "}
@@ -213,7 +213,7 @@ export default function CheckoutModal({ isOpen, onClose, items, total }) {
                 href={launchedUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#d4af37] underline"
+                className="text-[#862f46] font-semibold underline"
               >
                 click here to open WhatsApp
               </a>
@@ -225,13 +225,13 @@ export default function CheckoutModal({ isOpen, onClose, items, total }) {
             <button
               type="button"
               onClick={onClose}
-              className="px-4 py-2.5 rounded-md border border-[#d4af37]/30 text-xs uppercase tracking-[0.14em] text-zinc-300 hover:border-[#d4af37] hover:text-[#f4f4f5] transition-colors cursor-pointer"
+              className="px-4 py-2.5 rounded-md border border-[#862f46]/30 text-xs uppercase tracking-[0.14em] text-[#351a24] hover:border-[#862f46] transition-colors cursor-pointer"
             >
               Cancel
             </button>
             <button
               type="submit"
-              className="px-5 py-2.5 rounded-md bg-[#d4af37] text-[#070709] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#c9b06b] transition-colors cursor-pointer"
+              className="px-5 py-2.5 rounded-md bg-[#862f46] text-[#f2e8d8] text-xs font-semibold uppercase tracking-[0.14em] hover:bg-[#351a24] transition-colors cursor-pointer"
             >
               Continue to WhatsApp
             </button>
@@ -241,4 +241,3 @@ export default function CheckoutModal({ isOpen, onClose, items, total }) {
     </div>
   );
 }
-

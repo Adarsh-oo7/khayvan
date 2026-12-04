@@ -53,21 +53,23 @@ function FacebookIcon({ className = "w-4 h-4" }) {
 
 export default function Footer() {
   return (
-    <footer className="border-t border-[#d4af37]/20 bg-[#070709] text-zinc-400 mt-16">
+    <footer className="bg-[#862f46] text-[#f2e8d8] mt-16">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
         {/* Brand */}
         <div className="md:col-span-1">
-          <h2 className="font-serif text-xl tracking-[0.22em] text-[#f4f4f5] mb-1">
-            {siteConfig.brand.name}
-          </h2>
-          <p className="text-xs tracking-[0.2em] uppercase text-[#d4af37] mb-3">
+          <img
+            src="/images/brand/khaythub-horizontal-cream.svg"
+            alt="KhaytHUB"
+            className="h-10 w-auto mb-3"
+          />
+          <p className="text-xs tracking-[0.2em] uppercase text-[#cd7786] mb-3">
             {siteConfig.brand.tagline}
           </p>
-          <p className="text-xs leading-relaxed text-zinc-400 mb-3">
+          <p className="text-xs leading-relaxed text-[#f2e8d8]/85 mb-3">
             {siteConfig.brand.description}
           </p>
-          <div className="flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-[#c9b06b]">
-            <Compass className="w-3.5 h-3.5 text-[#d4af37]" />
+          <div className="flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-[#f2e8d8]/90">
+            <Compass className="w-3.5 h-3.5 text-[#cd7786]" />
             <span>
               {siteConfig.brand.subBrand} · {siteConfig.brand.locationShort}
             </span>
@@ -76,28 +78,22 @@ export default function Footer() {
 
         {/* Navigation */}
         <div>
-          <h3 className="text-xs uppercase tracking-[0.2em] text-[#f4f4f5] font-semibold mb-4">
+          <h3 className="text-xs uppercase tracking-[0.2em] text-[#f2e8d8] font-semibold mb-4">
             Navigation
           </h3>
-          <ul className="space-y-2.5 text-sm">
+          <ul className="space-y-2.5 text-sm text-[#f2e8d8]/85">
             <li>
-              <Link href="/" className="hover:text-[#d4af37] transition-colors">
+              <Link href="/" className="hover:text-white transition-colors">
                 Home
               </Link>
             </li>
             <li>
-              <Link
-                href="/shop"
-                className="hover:text-[#d4af37] transition-colors"
-              >
+              <Link href="/shop" className="hover:text-white transition-colors">
                 Shop Collection
               </Link>
             </li>
             <li>
-              <Link
-                href="/cart"
-                className="hover:text-[#d4af37] transition-colors"
-              >
+              <Link href="/cart" className="hover:text-white transition-colors">
                 Shopping Cart
               </Link>
             </li>
@@ -106,32 +102,32 @@ export default function Footer() {
 
         {/* Contact */}
         <div>
-          <h3 className="text-xs uppercase tracking-[0.2em] text-[#f4f4f5] font-semibold mb-4">
+          <h3 className="text-xs uppercase tracking-[0.2em] text-[#f2e8d8] font-semibold mb-4">
             Contact
           </h3>
-          <ul className="space-y-3 text-sm">
+          <ul className="space-y-3 text-sm text-[#f2e8d8]/85">
             <li className="flex items-start gap-2.5">
-              <MapPin className="w-4 h-4 text-[#d4af37] shrink-0 mt-0.5" />
+              <MapPin className="w-4 h-4 text-[#cd7786] shrink-0 mt-0.5" />
               <span className="text-xs leading-relaxed">
                 {siteConfig.contact.address}
               </span>
             </li>
             <li className="flex items-center gap-2.5">
-              <Phone className="w-4 h-4 text-[#d4af37] shrink-0" />
+              <Phone className="w-4 h-4 text-[#cd7786] shrink-0" />
               <a
                 href={siteConfig.social.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-xs hover:text-[#d4af37] transition-colors"
+                className="text-xs hover:text-white transition-colors"
               >
                 {siteConfig.contact.phoneDisplay}
               </a>
             </li>
             <li className="flex items-center gap-2.5">
-              <Mail className="w-4 h-4 text-[#d4af37] shrink-0" />
+              <Mail className="w-4 h-4 text-[#cd7786] shrink-0" />
               <a
                 href={`mailto:${siteConfig.contact.email}`}
-                className="text-xs hover:text-[#d4af37] transition-colors"
+                className="text-xs hover:text-white transition-colors"
               >
                 {siteConfig.contact.email}
               </a>
@@ -141,7 +137,7 @@ export default function Footer() {
 
         {/* Social Media */}
         <div>
-          <h3 className="text-xs uppercase tracking-[0.2em] text-[#f4f4f5] font-semibold mb-4">
+          <h3 className="text-xs uppercase tracking-[0.2em] text-[#f2e8d8] font-semibold mb-4">
             Connect With Us
           </h3>
           <div className="flex flex-col gap-3">
@@ -149,35 +145,35 @@ export default function Footer() {
               href={siteConfig.social.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 text-sm text-zinc-300 hover:text-[#d4af37] transition-colors"
+              className="inline-flex items-center gap-2.5 text-sm text-[#f2e8d8]/90 hover:text-white transition-colors"
             >
-              <WhatsAppIcon className="w-4 h-4 text-[#d4af37]" />
+              <WhatsAppIcon className="w-4 h-4 text-[#cd7786]" />
               <span>WhatsApp</span>
             </a>
             <a
               href={siteConfig.social.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 text-sm text-zinc-300 hover:text-[#d4af37] transition-colors"
+              className="inline-flex items-center gap-2.5 text-sm text-[#f2e8d8]/90 hover:text-white transition-colors"
             >
-              <InstagramIcon className="w-4 h-4 text-[#d4af37]" />
+              <InstagramIcon className="w-4 h-4 text-[#cd7786]" />
               <span>Instagram</span>
             </a>
             <a
               href={siteConfig.social.facebook}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 text-sm text-zinc-300 hover:text-[#d4af37] transition-colors"
+              className="inline-flex items-center gap-2.5 text-sm text-[#f2e8d8]/90 hover:text-white transition-colors"
             >
-              <FacebookIcon className="w-4 h-4 text-[#d4af37]" />
+              <FacebookIcon className="w-4 h-4 text-[#cd7786]" />
               <span>Facebook</span>
             </a>
           </div>
         </div>
       </div>
 
-      <div className="border-t border-[#d4af37]/15 py-5 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] tracking-[0.18em] uppercase text-zinc-500">
+      <div className="border-t border-[#f2e8d8]/15 py-5 px-4 sm:px-6 bg-[#351a24]">
+        <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] tracking-[0.18em] uppercase text-[#f2e8d8]/75">
           <p>{siteConfig.brand.copyright}</p>
           <p>khaythub.com</p>
         </div>
@@ -185,4 +181,3 @@ export default function Footer() {
     </footer>
   );
 }
-

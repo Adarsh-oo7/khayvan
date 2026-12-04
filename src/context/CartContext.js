@@ -119,17 +119,17 @@ export function CartProvider({ children }) {
         <div
           role="status"
           aria-live="polite"
-          className="fixed bottom-20 right-4 sm:right-6 z-50 max-w-sm bg-[#121118] border border-[#d4af37]/50 rounded-md shadow-xl px-4 py-3 flex items-center gap-3"
+          className="fixed bottom-20 right-4 sm:right-6 z-50 max-w-sm bg-[#351a24] border border-[#cd7786]/50 rounded-md shadow-xl px-4 py-3 flex items-center gap-3"
         >
-          <CheckCircle2 className="w-5 h-5 text-[#d4af37] shrink-0" />
+          <CheckCircle2 className="w-5 h-5 text-[#cd7786] shrink-0" />
           <div className="flex-1 min-w-0">
-            <p className="text-sm font-medium text-[#f4f4f5] truncate">
+            <p className="text-sm font-medium text-[#f2e8d8] truncate">
               {toastProduct.name} added to cart
             </p>
             <Link
               href="/cart"
               onClick={() => setToastProduct(null)}
-              className="text-xs text-[#d4af37] hover:underline"
+              className="text-xs text-[#cd7786] hover:underline"
             >
               View Cart ({cartCount})
             </Link>
@@ -138,7 +138,7 @@ export function CartProvider({ children }) {
             type="button"
             onClick={() => setToastProduct(null)}
             aria-label="Dismiss notification"
-            className="text-zinc-400 hover:text-zinc-200 p-1"
+            className="text-[#f2e8d8]/70 hover:text-[#f2e8d8] p-1"
           >
             <X className="w-4 h-4" />
           </button>

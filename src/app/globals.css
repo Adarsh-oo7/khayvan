@@ -2,40 +2,31 @@
 
 @layer base {
   :root {
-    --background: #070709;
-    --foreground: #f4f4f5;
+    --background: #fcf7f0;
+    --foreground: #351a24;
+    --burgundy: #862f46;
+    --cream: #f2e8d8;
+    --dusty-rose: #cd7786;
+    --dark-plum: #351a24;
   }
 
   body {
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
     overflow-x: hidden;
   }
 
   ::selection {
-    background: #d4af37;
-    color: #070709;
+    background: #862f46;
+    color: #f2e8d8;
   }
 }
 
 .font-serif {
-  font-family: "Didot", "Bodoni MT", "Cinzel", "Cormorant Garamond", "Garamond", "Baskerville", "Georgia", serif;
+  font-family: "Cormorant Garamond", "Georgia", "Baskerville", serif;
 }
 
 .font-sans {
-  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
-}
-
-.gold-gradient-text {
-  background: linear-gradient(
-    135deg,
-    #fffbf0 0%,
-    #f7e7be 25%,
-    #d4af37 50%,
-    #aa771c 75%,
-    #ffd700 100%
-  );
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
 }

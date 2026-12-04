@@ -32,8 +32,8 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="dark">
-      <body className="antialiased bg-[#070709] text-[#e8e6e3] min-h-screen flex flex-col">
+    <html lang="en">
+      <body className="antialiased bg-[#fcf7f0] text-[#351a24] min-h-screen flex flex-col">
         <CartProvider>
           <Navbar />
           <main className="flex-1">{children}</main>
@@ -44,4 +44,3 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
-

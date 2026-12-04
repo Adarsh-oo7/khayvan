@@ -21,12 +21,12 @@ export default function ShopPage() {
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
-      <div className="border-b border-[#d4af37]/20 pb-8 mb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+      <div className="border-b border-[#862f46]/15 pb-8 mb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div>
-          <p className="text-xs uppercase tracking-[0.24em] text-[#d4af37] mb-2">
-            KHAYTHUB Collection
+          <p className="text-xs uppercase tracking-[0.24em] text-[#862f46] mb-2">
+            KhaytHUB Collection
           </p>
-          <h1 className="font-serif text-3xl sm:text-4xl text-[#f4f4f5] tracking-wide">
+          <h1 className="font-serif text-3xl sm:text-4xl text-[#351a24] tracking-wide font-medium">
             Fine Fragrances &amp; Attars
           </h1>
         </div>
@@ -47,8 +47,8 @@ export default function ShopPage() {
                 onClick={() => setSelectedCategory(category)}
                 className={`px-3.5 py-2 rounded-md text-xs uppercase tracking-[0.14em] border transition-colors cursor-pointer ${
                   active
-                    ? "bg-[#d4af37] text-[#070709] border-[#d4af37] font-semibold"
-                    : "bg-[#121118] text-zinc-300 border-[#d4af37]/25 hover:border-[#d4af37]/60"
+                    ? "bg-[#862f46] text-[#f2e8d8] border-[#862f46] font-semibold"
+                    : "bg-white text-[#351a24] border-[#862f46]/25 hover:border-[#862f46]"
                 }`}
               >
                 {category}
@@ -66,4 +66,3 @@ export default function ShopPage() {
     </div>
   );
 }
-
