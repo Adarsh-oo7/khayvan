@@ -6,7 +6,7 @@ export const siteConfig = {
     locationShort: "THALASSERY · KERALA",
     domain: "https://khaythub.com",
     description:
-      "A refined fragrance experience crafted in Thalassery, Kerala. Artisanal attars and fine perfumes designed to inspire and be remembered.",
+      "A perfume collection by Thweeb in Thalassery, Kerala. Browse fragrances from a range of perfume houses.",
     copyright: "© 2026 KHAYTHUB · ALL RIGHTS RESERVED",
   },
   contact: {

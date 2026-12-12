@@ -1,13 +1,11 @@
 import "./globals.css";
-import { CartProvider } from "@/context/CartContext";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import WhatsAppFloat from "@/components/WhatsAppFloat";
 
 export const metadata = {
   title: "KHAYTHUB · The Art of Fragrance | Thalassery",
   description:
-    "A new fragrance experience crafted to inspire and designed to be remembered. Artisanal attars and fine perfumes by Thweeb, Thalassery · Kerala.",
+    "Explore the perfume collection at KHAYTHUB by Thweeb in Thalassery, Kerala, with fragrance details and six photos per product.",
   keywords: [
     "Khaythub",
     "khaythub.com",
@@ -23,7 +21,7 @@ export const metadata = {
   openGraph: {
     title: "KHAYTHUB · The Art of Fragrance",
     description:
-      "Artisanal attars and fine perfumes by Thweeb, Thalassery · Kerala. khaythub.com",
+      "A curated collection of perfumes by KHAYTHUB in Thalassery, Kerala.",
     url: "https://khaythub.com",
     siteName: "KHAYTHUB",
     type: "website",
@@ -34,12 +32,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className="antialiased bg-[#fcf7f0] text-[#351a24] min-h-screen flex flex-col">
-        <CartProvider>
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
-          <WhatsAppFloat />
-        </CartProvider>
       </body>
     </html>
   );

@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { siteConfig } from "@/config/site";
-import { products } from "@/data/products";
+import perfumes from "@/data/perfume-galleries.json";
 import ProductCard from "@/components/ProductCard";
 
 export default function HomePage() {
-  const featuredProducts = products.filter((p) => p.featured);
+  const featuredIds = ["royal-mirage-original", "davidoff-cool-water", "ted-lapidus-rumba", "remy-marquis-shalis-woman"];
+  const featuredProducts = featuredIds.map((id) => perfumes.find((p) => p.id === id)).filter(Boolean);
 
   return (
     <div>
@@ -27,9 +28,8 @@ export default function HomePage() {
           </p>
 
           <p className="text-sm sm:text-base text-[#f2e8d8]/85 max-w-xl leading-relaxed mb-8">
-            Crafted to inspire, designed to be remembered. Explore our curated
-            collection of fine Eau de Parfums, Extraits, and traditional
-            concentrated attars.
+            Explore a selection of perfumes from international fragrance houses,
+            curated in Thalassery, Kerala.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
@@ -37,7 +37,7 @@ export default function HomePage() {
               href="/shop"
               className="inline-flex items-center gap-2 px-7 py-3 rounded-md bg-[#f2e8d8] text-[#351a24] text-xs font-semibold uppercase tracking-[0.18em] hover:bg-white transition-colors"
             >
-              <span>Shop Now</span>
+              <span>Browse Perfumes</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
 
@@ -45,7 +45,7 @@ export default function HomePage() {
               href="#about"
               className="inline-flex items-center px-7 py-3 rounded-md border border-[#f2e8d8]/45 text-xs uppercase tracking-[0.18em] text-[#f2e8d8] hover:border-[#f2e8d8] hover:bg-[#351a24]/30 transition-colors"
             >
-              Our Heritage
+              About Us
             </a>
           </div>
         </div>
@@ -74,7 +74,7 @@ export default function HomePage() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {featuredProducts.map((product) => (
-            <ProductCard key={product.id} product={product} />
+            <ProductCard key={product.id} product={product} studioPhoto={product.gallery[1]} />
           ))}
         </div>
       </section>
@@ -89,15 +89,12 @@ export default function HomePage() {
             {siteConfig.brand.subBrand} · {siteConfig.brand.locationShort}
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl text-[#351a24] tracking-wide font-medium mb-5">
-            Rooted in Malabar Craftsmanship
+            A Fragrance Collection in Thalassery
           </h2>
           <p className="text-sm sm:text-base text-[#351a24]/80 leading-relaxed mb-6">
-            Born from the storied spice heritage of Thalassery,{" "}
-            <span className="font-semibold text-[#862f46]">KhaytHUB</span>{" "}
-            brings together traditional attar-making and contemporary
-            perfumery. Every bottle is composed in small batches using rich
-            agarwood, warm resins, saffron, and botanical extracts for lasting
-            depth and character.
+            KhaytHUB by Thweeb brings together perfumes from a range of fragrance houses.
+            Browse by maker and scent profile, then open a product to see its bottle,
+            packaging and confirmed details.
           </p>
           <Link
             href="/shop"
