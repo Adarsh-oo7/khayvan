@@ -2,8 +2,8 @@ import perfumeGalleries from "@/data/perfume-galleries.json";
 import ShopCatalog from "@/components/ShopCatalog";
 
 export const metadata = {
-  title: "Perfume Collection | KHAYTHUB, Thalassery",
-  description: "Browse the KHAYTHUB perfume collection. Compare fragrance profiles, bottle sizes and packaging views from our Thalassery shop.",
+  title: "Fragrances, Gift Sets & Personal Care | KHAYTHUB, Thalassery",
+  description: "Browse perfumes, fragrance gift sets and personal care at KHAYTHUB in Thalassery. See product details and six photos for every item.",
   alternates: { canonical: "/shop" },
 };
 
@@ -18,9 +18,9 @@ export default function ShopPage() {
       <header className="mb-6 overflow-hidden rounded-md bg-[#39202c] text-[#fff4e4] sm:mb-8 md:grid md:grid-cols-[1.1fr_0.9fr]">
         <div className="flex flex-col justify-center px-6 py-8 sm:px-10 sm:py-10">
           <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-[#e9bf9e]">KhaytHUB · Thalassery</p>
-          <h1 className="font-serif text-4xl leading-tight sm:text-5xl">Perfume Collection</h1>
+          <h1 className="font-serif text-4xl leading-tight sm:text-5xl">Fragrance & Personal Care</h1>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-[#fff4e4]/85 sm:text-base">
-            Explore perfumes from international fragrance houses, selected in Thalassery.
+            Explore perfumes, fragrance gift sets and everyday personal care, selected in Thalassery.
           </p>
         </div>
         <img src={cover.src} srcSet={`${cover.thumb} 480w, ${cover.src} 1200w`}

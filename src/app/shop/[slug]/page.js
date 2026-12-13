@@ -16,7 +16,7 @@ export async function generateMetadata({ params }) {
   const product = perfumeGalleries.find(({ id }) => id === slug);
   if (!product) return {};
   const title = `${product.name} | KHAYTHUB`;
-  const description = [product.description, product.volume ? `Bottle size: ${product.volume}.` : null].filter(Boolean).join(" ");
+  const description = [product.description, product.volume ? `Pack size: ${product.volume}.` : null].filter(Boolean).join(" ");
   return {
     title, description,
     alternates: { canonical: `/shop/${product.id}` },
@@ -31,16 +31,17 @@ export default async function PerfumePage({ params }) {
 
   const facts = [
     ["Brand", product.brand],
-    ["Concentration", product.concentration],
-    ["Bottle size", product.volume],
+    ["Product type", product.category],
+    [product.category === "Gift Set" ? "Includes" : "Concentration", product.concentration],
+    ["Pack size", product.volume],
     ["Scent notes", product.notes?.join(" · ")],
   ].filter(([, value]) => Boolean(value));
 
-  const enquiry = `mailto:${siteConfig.contact.email}?subject=${encodeURIComponent(`Perfume enquiry: ${product.name}`)}`;
+  const enquiry = `mailto:${siteConfig.contact.email}?subject=${encodeURIComponent(`Product enquiry: ${product.name}`)}`;
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-14">
-      <Link href="/shop" className="text-sm font-semibold text-[#862f46] hover:underline">← Back to perfumes</Link>
+      <Link href="/shop" className="text-sm font-semibold text-[#862f46] hover:underline">← Back to shop</Link>
       <header className="mb-7 mt-6">
         <p className="text-xs uppercase tracking-[0.24em] text-[#862f46]">{product.brand || "KhaytHUB Collection"}</p>
         <h1 className="mt-2 font-serif text-3xl text-[#351a24] sm:text-4xl">{product.name}</h1>
@@ -48,7 +49,7 @@ export default async function PerfumePage({ params }) {
       <PerfumeGallery name={product.name} images={product.gallery} />
       <p className="mt-2 text-xs text-[#351a24]/65">AI-styled product visuals. For ingredients and batch details, refer to the physical packaging.</p>
       <section aria-labelledby="product-details" className="mt-8 rounded-md border border-[#862f46]/15 bg-white p-5 sm:p-7">
-        <h2 id="product-details" className="font-serif text-2xl text-[#351a24]">About this fragrance</h2>
+        <h2 id="product-details" className="font-serif text-2xl text-[#351a24]">About this product</h2>
         <p className="mt-3 max-w-prose text-sm leading-relaxed text-[#351a24]/80">{product.description}</p>
         <dl className="mt-5 grid gap-4 border-t border-[#862f46]/15 pt-5 text-sm sm:grid-cols-2">
           {facts.map(([label, value]) => (
@@ -61,7 +62,7 @@ export default async function PerfumePage({ params }) {
         <div className="mt-6 flex flex-wrap items-center gap-4">
           <BuyButton name={product.name} />
           <a href={enquiry} className="text-sm font-semibold text-[#862f46] hover:underline">
-            Enquire about this perfume
+            Enquire about this product
           </a>
         </div>
       </section>

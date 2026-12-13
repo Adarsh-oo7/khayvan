@@ -1118,46 +1118,56 @@
   },
   {
     "id": "rasasi-blue-lady",
-    "name": "Rasasi Blue Lady",
-    "category": "Perfume",
-    "image": "/images/products/gallery/rasasi-blue-lady/01-thumb.webp",
+    "name": "Rasasi Blue Lady EDP Gift Pack",
+    "category": "Gift Set",
+    "image": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/01-thumb.webp",
     "gallery": [
       {
-        "src": "/images/products/gallery/rasasi-blue-lady/01.webp",
-        "thumb": "/images/products/gallery/rasasi-blue-lady/01-thumb.webp",
-        "label": "Studio hero"
-      },
-      {
-        "src": "/images/products/gallery/rasasi-blue-lady/02.webp",
-        "thumb": "/images/products/gallery/rasasi-blue-lady/02-thumb.webp",
-        "label": "Editorial hero",
-        "width": 480,
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 439,
         "height": 480
       },
       {
-        "src": "/images/products/gallery/rasasi-blue-lady/03.webp",
-        "thumb": "/images/products/gallery/rasasi-blue-lady/03-thumb.webp",
-        "label": "Front brand detail"
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
       },
       {
-        "src": "/images/products/gallery/rasasi-blue-lady/04.webp",
-        "thumb": "/images/products/gallery/rasasi-blue-lady/04-thumb.webp",
-        "label": "Rear emblem detail"
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/03-thumb.webp",
+        "label": "White Side Panel",
+        "width": 360,
+        "height": 480
       },
       {
-        "src": "/images/products/gallery/rasasi-blue-lady/05.webp",
-        "thumb": "/images/products/gallery/rasasi-blue-lady/05-thumb.webp",
-        "label": "Upper side detail"
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/04-thumb.webp",
+        "label": "Rear Volume Mark",
+        "width": 480,
+        "height": 165
       },
       {
-        "src": "/images/products/gallery/rasasi-blue-lady/06.webp",
-        "thumb": "/images/products/gallery/rasasi-blue-lady/06-thumb.webp",
-        "label": "Opposite side fold detail"
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/05-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 480,
+        "height": 325
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady/06-thumb.webp",
+        "label": "Violet Side Seam Detail",
+        "width": 480,
+        "height": 275
       }
     ],
     "brand": "Rasasi",
-    "concentration": "Eau de Parfum",
-    "volume": "40 mL",
+    "concentration": "Eau de Parfum + Deodorant Spray",
+    "volume": "40 mL EDP + 50 mL spray",
     "summary": "Fresh florals with a soft, powdery dry-down.",
     "description": "Blue Lady opens with tuberose, ylang-ylang and orange blossom. Plum and jasmine lead into sandalwood, vanilla and musk. This is the Blue Lady set shown with a separate 50 mL deodorant spray.",
     "notes": [
@@ -1272,39 +1282,49 @@
     "id": "rasasi-romance-pour-femme",
     "name": "Rasasi Romance Pour Femme",
     "category": "Perfume",
-    "image": "/images/products/gallery/rasasi-romance-pour-femme/01-thumb.webp",
+    "image": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/01-thumb.webp",
     "gallery": [
       {
-        "src": "/images/products/gallery/rasasi-romance-pour-femme/01.webp",
-        "thumb": "/images/products/gallery/rasasi-romance-pour-femme/01-thumb.webp",
-        "label": "White studio hero"
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
       },
       {
-        "src": "/images/products/gallery/rasasi-romance-pour-femme/02.webp",
-        "thumb": "/images/products/gallery/rasasi-romance-pour-femme/02-thumb.webp",
-        "label": "Editorial hero",
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/03-thumb.webp",
+        "label": "Front Lid Detail",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/04-thumb.webp",
+        "label": "Fragrance and Volume Detail",
         "width": 480,
-        "height": 640
+        "height": 340
       },
       {
-        "src": "/images/products/gallery/rasasi-romance-pour-femme/03.webp",
-        "thumb": "/images/products/gallery/rasasi-romance-pour-femme/03-thumb.webp",
-        "label": "Box front"
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/05-thumb.webp",
+        "label": "Rear Lid and Seal Detail",
+        "width": 480,
+        "height": 231
       },
       {
-        "src": "/images/products/gallery/rasasi-romance-pour-femme/04.webp",
-        "thumb": "/images/products/gallery/rasasi-romance-pour-femme/04-thumb.webp",
-        "label": "Rear collar detail"
-      },
-      {
-        "src": "/images/products/gallery/rasasi-romance-pour-femme/05.webp",
-        "thumb": "/images/products/gallery/rasasi-romance-pour-femme/05-thumb.webp",
-        "label": "Side wrap detail"
-      },
-      {
-        "src": "/images/products/gallery/rasasi-romance-pour-femme/06.webp",
-        "thumb": "/images/products/gallery/rasasi-romance-pour-femme/06-thumb.webp",
-        "label": "Underside rim detail"
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-romance-pour-femme/06-thumb.webp",
+        "label": "Rear Maker Mark",
+        "width": 480,
+        "height": 201
       }
     ],
     "brand": "Rasasi",
@@ -1771,5 +1791,1490 @@
       "Patchouli"
     ],
     "reference": "https://www.ted-lapidus.com/en/fragrances"
+  },
+  {
+    "id": "arabiyat-al-faris-arabe-gift-set",
+    "name": "Arabiyat Al Faris Arabe Gift Set",
+    "brand": "Arabiyat",
+    "category": "Gift Set",
+    "concentration": "Eau de Parfum + Perfume Spray",
+    "volume": "100 mL EDP + 200 mL spray",
+    "image": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/03-thumb.webp",
+        "label": "Bottle Cap Through Window",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/04-thumb.webp",
+        "label": "Side Horseshoe Print Detail",
+        "width": 312,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/05-thumb.webp",
+        "label": "Opposite Side Nameplate",
+        "width": 402,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-arabe-gift-set/06-thumb.webp",
+        "label": "Base Maker Mark",
+        "width": 480,
+        "height": 201
+      }
+    ],
+    "summary": "The Arabe edition of Al Faris in a boxed perfume-and-spray set.",
+    "description": "The Arabe edition of Al Faris in a boxed perfume-and-spray set."
+  },
+  {
+    "id": "arabiyat-al-faris-kenz-gift-set",
+    "name": "Arabiyat Al Faris Kenz Gift Set",
+    "brand": "Arabiyat",
+    "category": "Gift Set",
+    "concentration": "Eau de Parfum + Perfume Spray",
+    "volume": "",
+    "image": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/03-thumb.webp",
+        "label": "Bottle Cap Through Window",
+        "width": 480,
+        "height": 303
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/04-thumb.webp",
+        "label": "Side Horseshoe Print Detail",
+        "width": 318,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/05-thumb.webp",
+        "label": "Opposite Side Nameplate",
+        "width": 408,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-al-faris-kenz-gift-set/06-thumb.webp",
+        "label": "Base Maker Mark",
+        "width": 480,
+        "height": 186
+      }
+    ],
+    "summary": "The Kenz edition of Al Faris in a boxed perfume-and-spray set.",
+    "description": "The Kenz edition of Al Faris in a boxed perfume-and-spray set."
+  },
+  {
+    "id": "arabiyat-lamsat-harir-gift-set",
+    "name": "Arabiyat Lamsat Harir Gift Set",
+    "brand": "Arabiyat",
+    "category": "Gift Set",
+    "concentration": "Eau de Parfum + Perfume Spray",
+    "volume": "100 mL EDP + 200 mL spray",
+    "image": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/03-thumb.webp",
+        "label": "Bottle Cap Detail",
+        "width": 480,
+        "height": 324
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/04-thumb.webp",
+        "label": "Foil Side Pattern Detail",
+        "width": 313,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/05-thumb.webp",
+        "label": "Opposite Side Foil Mark",
+        "width": 445,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-lamsat-harir-gift-set/06-thumb.webp",
+        "label": "Base Maker Mark",
+        "width": 480,
+        "height": 209
+      }
+    ],
+    "summary": "The red Lamsat Harir edition pairs an eau de parfum with a matching perfume spray in a coordinated presentation box.",
+    "description": "The red Lamsat Harir edition pairs an eau de parfum with a matching perfume spray in a coordinated presentation box."
+  },
+  {
+    "id": "arabiyat-oud-al-layl-aswad-gift-set",
+    "name": "Arabiyat Oud Al Layl Aswad Gift Set",
+    "brand": "Arabiyat",
+    "category": "Gift Set",
+    "concentration": "Eau de Parfum + Perfume Spray",
+    "volume": "100 mL EDP + 200 mL spray",
+    "image": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/03-thumb.webp",
+        "label": "Bottle Cap Detail",
+        "width": 480,
+        "height": 398
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/04-thumb.webp",
+        "label": "Side Brushstroke Detail",
+        "width": 341,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/05-thumb.webp",
+        "label": "Opposite Side Foil Mark",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/arabiyat-oud-al-layl-aswad-gift-set/06-thumb.webp",
+        "label": "Base Maker Mark",
+        "width": 480,
+        "height": 204
+      }
+    ],
+    "summary": "The Aswad edition pairs an eau de parfum with a matching perfume spray in a charcoal-and-gold presentation box.",
+    "description": "The Aswad edition pairs an eau de parfum with a matching perfume spray in a charcoal-and-gold presentation box."
+  },
+  {
+    "id": "rasasi-blue-lady-deodorant-body-spray",
+    "name": "Rasasi Blue Lady Deodorant Body Spray",
+    "brand": "Rasasi",
+    "category": "Deodorant",
+    "concentration": "",
+    "volume": "200 mL",
+    "image": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/03-thumb.webp",
+        "label": "Cap Detail",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/05-thumb.webp",
+        "label": "Rear Maker Mark",
+        "width": 480,
+        "height": 251
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-lady-deodorant-body-spray/06-thumb.webp",
+        "label": "Lower Front Branding",
+        "width": 439,
+        "height": 480
+      }
+    ],
+    "summary": "The Blue Lady deodorant body spray, sold as a standalone can.",
+    "description": "The Blue Lady deodorant body spray, sold as a standalone can. This is the spray, not the Blue Lady eau de parfum gift pack."
+  },
+  {
+    "id": "rasasi-blue-for-men-deodorant-body-spray",
+    "name": "Rasasi Blue for Men Deodorant Body Spray",
+    "brand": "Rasasi",
+    "category": "Deodorant",
+    "concentration": "",
+    "volume": "200 mL",
+    "image": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/03-thumb.webp",
+        "label": "Clear Cap Detail",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/05-thumb.webp",
+        "label": "Rear Maker Mark",
+        "width": 480,
+        "height": 198
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/rasasi-blue-for-men-deodorant-body-spray/06-thumb.webp",
+        "label": "Lower Front Branding",
+        "width": 480,
+        "height": 360
+      }
+    ],
+    "summary": "The Blue for Men fragrance in deodorant body spray format, with its deep-blue can and white spray actuator.",
+    "description": "The Blue for Men fragrance in deodorant body spray format, with its deep-blue can and white spray actuator."
+  },
+  {
+    "id": "sapil-solid-perfume-spray",
+    "name": "Sapil Solid Perfume Spray",
+    "brand": "Sapil",
+    "category": "Perfume Spray",
+    "concentration": "Perfume Spray",
+    "volume": "200 mL",
+    "image": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/03-thumb.webp",
+        "label": "Chrome Cap Detail",
+        "width": 480,
+        "height": 240
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/05-thumb.webp",
+        "label": "Rear Solid Mark",
+        "width": 480,
+        "height": 209
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/sapil-solid-perfume-spray/06-thumb.webp",
+        "label": "Volume Detail",
+        "width": 458,
+        "height": 480
+      }
+    ],
+    "summary": "Sapil Solid for Men in a silver-and-blue perfume spray can.",
+    "description": "Sapil Solid for Men in a silver-and-blue perfume spray can. This is the 200 mL spray, not the Solid Black eau de toilette."
+  },
+  {
+    "id": "davidoff-cool-water-deodorant",
+    "name": "Davidoff Cool Water Deodorant Spray",
+    "brand": "Davidoff",
+    "category": "Deodorant",
+    "concentration": "",
+    "volume": "150 mL",
+    "image": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/03-thumb.webp",
+        "label": "Cap Detail",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/05-thumb.webp",
+        "label": "Rear Maker Mark",
+        "width": 480,
+        "height": 215
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/davidoff-cool-water-deodorant/06-thumb.webp",
+        "label": "Volume Detail",
+        "width": 480,
+        "height": 376
+      }
+    ],
+    "summary": "Cool Water in a 150 mL deodorant spray can.",
+    "description": "Cool Water in a 150 mL deodorant spray can. This is the deodorant format, not the Cool Water Eau de Toilette."
+  },
+  {
+    "id": "havoc-deodorant-spray",
+    "name": "Havoc Deodorant Spray",
+    "brand": "Havoc",
+    "category": "Deodorant",
+    "concentration": "",
+    "volume": "200 mL",
+    "image": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/03-thumb.webp",
+        "label": "Cap Detail",
+        "width": 480,
+        "height": 439
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/05-thumb.webp",
+        "label": "Rear Volume Detail",
+        "width": 480,
+        "height": 160
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/havoc-deodorant-spray/06-thumb.webp",
+        "label": "Lower Front Emblem",
+        "width": 480,
+        "height": 427
+      }
+    ],
+    "summary": "Havoc in a silver 200 mL deodorant spray can with its black Art Deco label.",
+    "description": "Havoc in a silver 200 mL deodorant spray can with its black Art Deco label. This is separate from the 75 mL Havoc Perfume Spray."
+  },
+  {
+    "id": "lulu-gallery-maryam-body-lotion",
+    "name": "Lulu Gallery Maryam Body Lotion",
+    "brand": "Lulu Gallery",
+    "category": "Body Lotion",
+    "concentration": "",
+    "volume": "40 mL",
+    "image": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/03-thumb.webp",
+        "label": "English Side Panel",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/04-thumb.webp",
+        "label": "Window and Gold Cap Detail",
+        "width": 332,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/05-thumb.webp",
+        "label": "Top Maker Mark",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/lulu-gallery-maryam-body-lotion/06-thumb.webp",
+        "label": "Rear Ornament and Maker Mark",
+        "width": 480,
+        "height": 291
+      }
+    ],
+    "summary": "Maryam body lotion in a 40 mL container, presented in a silver decorative window box.",
+    "description": "Maryam body lotion in a 40 mL container, presented in a silver decorative window box."
+  },
+  {
+    "id": "yardley-imperial-sandalwood-perfumed-talc",
+    "name": "Yardley Imperial Sandalwood Perfumed Talc",
+    "brand": "Yardley London",
+    "category": "Talc",
+    "concentration": "",
+    "volume": "250 g",
+    "image": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/03-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 400,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/04-thumb.webp",
+        "label": "Rear Brand Detail",
+        "width": 480,
+        "height": 240
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/05-thumb.webp",
+        "label": "Side Name Detail",
+        "width": 160,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-imperial-sandalwood-perfumed-talc/06-thumb.webp",
+        "label": "Metal Base Rim Detail",
+        "width": 480,
+        "height": 160
+      }
+    ],
+    "summary": "Yardley London’s Imperial Sandalwood perfumed talc in its original patterned pack.",
+    "description": "Yardley London’s Imperial Sandalwood perfumed talc in its original patterned pack."
+  },
+  {
+    "id": "yardley-royal-red-roses-perfumed-talc",
+    "name": "Yardley Royal Red Roses Perfumed Talc",
+    "brand": "Yardley London",
+    "category": "Talc",
+    "concentration": "",
+    "volume": "250 g",
+    "image": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/03-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/04-thumb.webp",
+        "label": "Rear Brand Detail",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/05-thumb.webp",
+        "label": "Side Name Detail",
+        "width": 160,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-royal-red-roses-perfumed-talc/06-thumb.webp",
+        "label": "Metal Base Rim Detail",
+        "width": 480,
+        "height": 160
+      }
+    ],
+    "summary": "Yardley London’s Royal Red Roses perfumed talc, identified by its red rose packaging.",
+    "description": "Yardley London’s Royal Red Roses perfumed talc, identified by its red rose packaging."
+  },
+  {
+    "id": "yardley-imperial-jasmine-perfumed-talc",
+    "name": "Yardley Imperial Jasmine Perfumed Talc",
+    "brand": "Yardley London",
+    "category": "Talc",
+    "concentration": "",
+    "volume": "250 g",
+    "image": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/03-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/04-thumb.webp",
+        "label": "Rear Brand Detail",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/05-thumb.webp",
+        "label": "Side Name Detail",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-imperial-jasmine-perfumed-talc/06-thumb.webp",
+        "label": "Metal Base Rim Detail",
+        "width": 360,
+        "height": 480
+      }
+    ],
+    "summary": "Yardley London’s Imperial Jasmine perfumed talc in the jasmine-flower pack.",
+    "description": "Yardley London’s Imperial Jasmine perfumed talc in the jasmine-flower pack."
+  },
+  {
+    "id": "yardley-english-lavender-perfumed-talc",
+    "name": "Yardley English Lavender Perfumed Talc",
+    "brand": "Yardley London",
+    "category": "Talc",
+    "concentration": "",
+    "volume": "250 g",
+    "image": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/03-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/04-thumb.webp",
+        "label": "Rear Brand Detail",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/05-thumb.webp",
+        "label": "Side Name Detail",
+        "width": 160,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-english-lavender-perfumed-talc/06-thumb.webp",
+        "label": "Cap and Shoulder Detail",
+        "width": 480,
+        "height": 210
+      }
+    ],
+    "summary": "Yardley London’s English Lavender perfumed talc in the lavender-flower pack.",
+    "description": "Yardley London’s English Lavender perfumed talc in the lavender-flower pack."
+  },
+  {
+    "id": "yardley-gentleman-classic-deodorising-talc",
+    "name": "Yardley Gentleman Classic Deodorising Talc",
+    "brand": "Yardley London",
+    "category": "Talc",
+    "concentration": "",
+    "volume": "250 g",
+    "image": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/03-thumb.webp",
+        "label": "Shaker Cap Detail",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 412,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/05-thumb.webp",
+        "label": "Rear Variant Mark",
+        "width": 480,
+        "height": 194
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-gentleman-classic-deodorising-talc/06-thumb.webp",
+        "label": "Lower Front Detail",
+        "width": 439,
+        "height": 480
+      }
+    ],
+    "summary": "Yardley Gentleman Classic deodorising talc for men in a charcoal herringbone tin with a gold-tone label.",
+    "description": "Yardley Gentleman Classic deodorising talc for men in a charcoal herringbone tin with a gold-tone label."
+  },
+  {
+    "id": "yardley-original-deodorising-talc",
+    "name": "Yardley Original Deodorising Talc",
+    "brand": "Yardley London",
+    "category": "Talc",
+    "concentration": "",
+    "volume": "250 g",
+    "image": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/03-thumb.webp",
+        "label": "Shaker Cap Detail",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/05-thumb.webp",
+        "label": "Rear Variant Mark",
+        "width": 480,
+        "height": 197
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/yardley-original-deodorising-talc/06-thumb.webp",
+        "label": "Lower Front Detail",
+        "width": 439,
+        "height": 480
+      }
+    ],
+    "summary": "Yardley Original deodorising talc for men in a gold striped tin.",
+    "description": "Yardley Original deodorising talc for men in a gold striped tin. This is the Original variant, not Gentleman Classic."
+  },
+  {
+    "id": "enchanteur-charming-perfumed-talc",
+    "name": "Enchanteur Charming Perfumed Talc",
+    "brand": "Enchanteur",
+    "category": "Talc",
+    "concentration": "",
+    "volume": "250 g",
+    "image": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/03-thumb.webp",
+        "label": "Top Cap Detail",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/05-thumb.webp",
+        "label": "Rear Weight Detail",
+        "width": 480,
+        "height": 161
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/enchanteur-charming-perfumed-talc/06-thumb.webp",
+        "label": "Ribbed Base Detail",
+        "width": 480,
+        "height": 320
+      }
+    ],
+    "summary": "Charming perfumed talc in Enchanteur’s ribbed ivory container with the yellow rose label.",
+    "description": "Charming perfumed talc in Enchanteur’s ribbed ivory container with the yellow rose label."
+  },
+  {
+    "id": "enchanteur-alluring-perfumed-talc",
+    "name": "Enchanteur Alluring Perfumed Talc",
+    "brand": "Enchanteur",
+    "category": "Talc",
+    "concentration": "",
+    "volume": "250 g",
+    "image": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/03-thumb.webp",
+        "label": "Top Cap Detail",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/05-thumb.webp",
+        "label": "Rear Weight Detail",
+        "width": 480,
+        "height": 160
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/enchanteur-alluring-perfumed-talc/06-thumb.webp",
+        "label": "Ribbed Base Detail",
+        "width": 452,
+        "height": 480
+      }
+    ],
+    "summary": "Alluring perfumed talc in Enchanteur’s ribbed ivory container with the purple rose label.",
+    "description": "Alluring perfumed talc in Enchanteur’s ribbed ivory container with the purple rose label."
+  },
+  {
+    "id": "jergens-soothing-aloe-moisturizer",
+    "name": "Jergens Soothing Aloe Moisturizer",
+    "brand": "Jergens",
+    "category": "Body Lotion",
+    "concentration": "",
+    "volume": "400 mL",
+    "image": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/03-thumb.webp",
+        "label": "Champagne Pump Detail",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/05-thumb.webp",
+        "label": "Rear Maker Mark",
+        "width": 480,
+        "height": 251
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/jergens-soothing-aloe-moisturizer/06-thumb.webp",
+        "label": "Volume Detail",
+        "width": 480,
+        "height": 256
+      }
+    ],
+    "summary": "Jergens Soothing Aloe body moisturizer with cucumber extract and aloe vera, in a 400 mL pump bottle.",
+    "description": "Jergens Soothing Aloe body moisturizer with cucumber extract and aloe vera, in a 400 mL pump bottle."
+  },
+  {
+    "id": "jergens-enriching-shea-butter-moisturizer",
+    "name": "Jergens Enriching Shea Butter Moisturizer",
+    "brand": "Jergens",
+    "category": "Body Lotion",
+    "concentration": "",
+    "volume": "400 mL",
+    "image": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/03-thumb.webp",
+        "label": "Gold Pump Detail",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/05-thumb.webp",
+        "label": "Rear Maker Mark",
+        "width": 480,
+        "height": 160
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/jergens-enriching-shea-butter-moisturizer/06-thumb.webp",
+        "label": "Volume Detail",
+        "width": 480,
+        "height": 288
+      }
+    ],
+    "summary": "Jergens Enriching Shea Butter body moisturizer in a 400 mL pump bottle with a gold-tone dispenser.",
+    "description": "Jergens Enriching Shea Butter body moisturizer in a 400 mL pump bottle with a gold-tone dispenser."
+  },
+  {
+    "id": "brylcreem-anti-dandruff-hair-cream",
+    "name": "Brylcreem Anti-Dandruff Hair Cream",
+    "brand": "Brylcreem",
+    "category": "Hair Care",
+    "concentration": "",
+    "volume": "140 mL",
+    "image": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/03-thumb.webp",
+        "label": "Molded Front Base Detail",
+        "width": 480,
+        "height": 160
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 480,
+        "height": 240
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/05-thumb.webp",
+        "label": "Arabic Label View",
+        "width": 470,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/brylcreem-anti-dandruff-hair-cream/06-thumb.webp",
+        "label": "Base Rim Detail",
+        "width": 480,
+        "height": 166
+      }
+    ],
+    "summary": "The green Brylcreem Anti-Dandruff hair cream jar.",
+    "description": "The green Brylcreem Anti-Dandruff hair cream jar. This is the Anti-Dandruff variant, not the red Moisturising Hairdressing."
+  },
+  {
+    "id": "brylcreem-moisturising-hairdressing",
+    "name": "Brylcreem Moisturising Hairdressing",
+    "brand": "Brylcreem",
+    "category": "Hair Care",
+    "concentration": "",
+    "volume": "140 mL",
+    "image": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/03-thumb.webp",
+        "label": "Lid Emblem Detail",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 480,
+        "height": 240
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/05-thumb.webp",
+        "label": "Arabic Label View",
+        "width": 480,
+        "height": 439
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/brylcreem-moisturising-hairdressing/06-thumb.webp",
+        "label": "Base Rim Detail",
+        "width": 480,
+        "height": 164
+      }
+    ],
+    "summary": "Brylcreem Moisturising Hairdressing in the red and ivory jar.",
+    "description": "Brylcreem Moisturising Hairdressing in the red and ivory jar."
+  },
+  {
+    "id": "glysolid-glycerin-cream",
+    "name": "Glysolid Glycerin Cream",
+    "brand": "Glysolid",
+    "category": "Body Cream",
+    "concentration": "",
+    "volume": "100 mL",
+    "image": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/03-thumb.webp",
+        "label": "Flip Cap Detail",
+        "width": 480,
+        "height": 286
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 320,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/05-thumb.webp",
+        "label": "Rear Branding",
+        "width": 480,
+        "height": 160
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/glysolid-glycerin-cream/06-thumb.webp",
+        "label": "Original Seal Detail",
+        "width": 480,
+        "height": 270
+      }
+    ],
+    "summary": "Glysolid Glycerin Cream in the original red 100 mL squeeze tube with a flip cap.",
+    "description": "Glysolid Glycerin Cream in the original red 100 mL squeeze tube with a flip cap."
+  },
+  {
+    "id": "vatika-nourish-and-protect-styling-hair-cream",
+    "name": "Vatika Nourish & Protect Styling Hair Cream",
+    "brand": "Vatika",
+    "category": "Hair Care",
+    "concentration": "",
+    "volume": "140 mL",
+    "image": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/03-thumb.webp",
+        "label": "Arabic Label View",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/04-thumb.webp",
+        "label": "English Label Detail",
+        "width": 480,
+        "height": 160
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/05-thumb.webp",
+        "label": "Rear Volume Detail",
+        "width": 480,
+        "height": 262
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-nourish-and-protect-styling-hair-cream/06-thumb.webp",
+        "label": "Base Rim Detail",
+        "width": 480,
+        "height": 196
+      }
+    ],
+    "summary": "Vatika Nourish & Protect styling hair cream with olive, henna and almond, in the green tub.",
+    "description": "Vatika Nourish & Protect styling hair cream with olive, henna and almond, in the green tub."
+  },
+  {
+    "id": "vatika-dandruff-guard-styling-hair-cream",
+    "name": "Vatika Dandruff Guard Styling Hair Cream",
+    "brand": "Vatika",
+    "category": "Hair Care",
+    "concentration": "",
+    "volume": "140 mL",
+    "image": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/03-thumb.webp",
+        "label": "Arabic Brand Detail",
+        "width": 480,
+        "height": 222
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/04-thumb.webp",
+        "label": "English Label Detail",
+        "width": 480,
+        "height": 240
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/05-thumb.webp",
+        "label": "Rear Maker Mark",
+        "width": 480,
+        "height": 340
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-dandruff-guard-styling-hair-cream/06-thumb.webp",
+        "label": "Base Rim Detail",
+        "width": 480,
+        "height": 231
+      }
+    ],
+    "summary": "Vatika Dandruff Guard styling hair cream with lemon, tea tree and almond, in the yellow tub.",
+    "description": "Vatika Dandruff Guard styling hair cream with lemon, tea tree and almond, in the yellow tub."
+  },
+  {
+    "id": "vatika-extreme-moisturizing-styling-hair-cream",
+    "name": "Vatika Extreme Moisturizing Styling Hair Cream",
+    "brand": "Vatika",
+    "category": "Hair Care",
+    "concentration": "",
+    "volume": "140 mL",
+    "image": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/03-thumb.webp",
+        "label": "Arabic Brand Detail",
+        "width": 480,
+        "height": 240
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/04-thumb.webp",
+        "label": "English Label Detail",
+        "width": 480,
+        "height": 240
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/05-thumb.webp",
+        "label": "Rear Volume Detail",
+        "width": 480,
+        "height": 240
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/vatika-extreme-moisturizing-styling-hair-cream/06-thumb.webp",
+        "label": "Base Rim Detail",
+        "width": 480,
+        "height": 205
+      }
+    ],
+    "summary": "Vatika Extreme Moisturizing styling hair cream with Spanish almond, in the orange tub.",
+    "description": "Vatika Extreme Moisturizing styling hair cream with Spanish almond, in the orange tub."
+  },
+  {
+    "id": "dr-rashel-vitamin-c-night-cream",
+    "name": "Dr. Rashel Vitamin C Night Cream",
+    "brand": "Dr. Rashel",
+    "category": "Face Cream",
+    "concentration": "",
+    "volume": "50 g",
+    "image": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/01-thumb.webp",
+        "label": "White Studio Hero",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/02-thumb.webp",
+        "label": "Editorial Hero",
+        "width": 439,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/03-thumb.webp",
+        "label": "Orange Top Panel",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/04-thumb.webp",
+        "label": "Front Label Detail",
+        "width": 480,
+        "height": 198
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/05-thumb.webp",
+        "label": "Side Heading Detail",
+        "width": 480,
+        "height": 160
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12/dr-rashel-vitamin-c-night-cream/06-thumb.webp",
+        "label": "Weight Detail",
+        "width": 480,
+        "height": 160
+      }
+    ],
+    "summary": "Dr.",
+    "description": "Dr. Rashel Vitamin C Night Cream with niacinamide. This is the night cream in the orange-and-white 50 g carton."
   }
 ]
