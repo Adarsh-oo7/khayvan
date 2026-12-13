@@ -155,6 +155,61 @@
     "reference": "https://myperfumes.ae/products/arabiyat-ameer-al-hub-layl-edp-100ml-men"
   },
   {
+    "id": "arabiyat-elham",
+    "name": "Arabiyat Elham",
+    "category": "Perfume",
+    "image": "/images/products/gallery/arabiyat-elham/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/arabiyat-elham/01.webp",
+        "thumb": "/images/products/gallery/arabiyat-elham/01-thumb.webp",
+        "label": "White studio carton",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/arabiyat-elham/02.webp",
+        "thumb": "/images/products/gallery/arabiyat-elham/02-thumb.webp",
+        "label": "Editorial carton",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/arabiyat-elham/03.webp",
+        "thumb": "/images/products/gallery/arabiyat-elham/03-thumb.webp",
+        "label": "Carton front",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/arabiyat-elham/04.webp",
+        "thumb": "/images/products/gallery/arabiyat-elham/04-thumb.webp",
+        "label": "Side print detail",
+        "width": 480,
+        "height": 337
+      },
+      {
+        "src": "/images/products/gallery/arabiyat-elham/05.webp",
+        "thumb": "/images/products/gallery/arabiyat-elham/05-thumb.webp",
+        "label": "Carton top",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/arabiyat-elham/06.webp",
+        "thumb": "/images/products/gallery/arabiyat-elham/06-thumb.webp",
+        "label": "Carton base symbols",
+        "width": 480,
+        "height": 480
+      }
+    ],
+    "brand": "Arabiyat",
+    "concentration": "Eau de Parfum",
+    "volume": "100 mL",
+    "summary": "Elham in its leaf-patterned presentation carton.",
+    "description": "The 100 mL Elham Eau de Parfum spray, shown in its dark teal carton with a fine leaf pattern. This gallery focuses on the packaging."
+  },
+  {
     "id": "arabiyat-intense-musk",
     "name": "Arabiyat Intense Musk",
     "category": "Perfume",
@@ -467,6 +522,117 @@
     "description": "This Oud Al Layl spray is marked Midnight Edition on the carton. Use the front and detail images to distinguish it from the original Oud Al Layl."
   },
   {
+    "id": "ard-al-zaafaran-mousuf",
+    "name": "Ard Al Zaafaran Mousuf",
+    "category": "Perfume",
+    "image": "/images/products/gallery/ard-al-zaafaran-mousuf/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/ard-al-zaafaran-mousuf/01.webp",
+        "thumb": "/images/products/gallery/ard-al-zaafaran-mousuf/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/ard-al-zaafaran-mousuf/02.webp",
+        "thumb": "/images/products/gallery/ard-al-zaafaran-mousuf/02-thumb.webp",
+        "label": "Editorial hero",
+        "width": 480,
+        "height": 640
+      },
+      {
+        "src": "/images/products/gallery/ard-al-zaafaran-mousuf/03.webp",
+        "thumb": "/images/products/gallery/ard-al-zaafaran-mousuf/03-thumb.webp",
+        "label": "Pouch brand patch",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/ard-al-zaafaran-mousuf/04.webp",
+        "thumb": "/images/products/gallery/ard-al-zaafaran-mousuf/04-thumb.webp",
+        "label": "Rear bottle emboss",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/ard-al-zaafaran-mousuf/05.webp",
+        "thumb": "/images/products/gallery/ard-al-zaafaran-mousuf/05-thumb.webp",
+        "label": "Bottle cap and neck",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/ard-al-zaafaran-mousuf/06.webp",
+        "thumb": "/images/products/gallery/ard-al-zaafaran-mousuf/06-thumb.webp",
+        "label": "Pouch closure",
+        "width": 480,
+        "height": 480
+      }
+    ],
+    "brand": "Ard Al Zaafaran",
+    "concentration": "Eau de Parfum",
+    "volume": "100 mL",
+    "summary": "Amber glass with a woven drawstring pouch.",
+    "description": "Mousuf comes in a rounded amber bottle with a gold-tone neck and a tan woven pouch. The gallery shows the bottle, pouch and embossed details."
+  },
+  {
+    "id": "brut-for-men",
+    "name": "Brut for Men Original",
+    "category": "Perfume",
+    "image": "/images/products/gallery/brut-for-men/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/brut-for-men/01.webp",
+        "thumb": "/images/products/gallery/brut-for-men/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 480,
+        "height": 640
+      },
+      {
+        "src": "/images/products/gallery/brut-for-men/02.webp",
+        "thumb": "/images/products/gallery/brut-for-men/02-thumb.webp",
+        "label": "Editorial hero",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/brut-for-men/03.webp",
+        "thumb": "/images/products/gallery/brut-for-men/03-thumb.webp",
+        "label": "Front medallion",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/brut-for-men/04.webp",
+        "thumb": "/images/products/gallery/brut-for-men/04-thumb.webp",
+        "label": "Rear volume print",
+        "width": 480,
+        "height": 160
+      },
+      {
+        "src": "/images/products/gallery/brut-for-men/05.webp",
+        "thumb": "/images/products/gallery/brut-for-men/05-thumb.webp",
+        "label": "Cap through Plexi",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/brut-for-men/06.webp",
+        "thumb": "/images/products/gallery/brut-for-men/06-thumb.webp",
+        "label": "Rear Plexi base",
+        "width": 480,
+        "height": 201
+      }
+    ],
+    "brand": "Brut",
+    "concentration": "Eau de Toilette",
+    "volume": "100 mL",
+    "summary": "The Original with its silver medallion and clear presentation case.",
+    "description": "Brut Original Eau de Toilette in the 100 mL Plexi Case edition, with a green bottle, polished silver-tone cap and chained front medallion.",
+    "reference": "https://www.brut-for-men.com/products"
+  },
+  {
     "id": "davidoff-cool-water",
     "name": "Davidoff Cool Water",
     "category": "Perfume",
@@ -577,6 +743,173 @@
       "Labdanum"
     ],
     "reference": "https://www.interparfumsinc.com/products/desire-red"
+  },
+  {
+    "id": "eternal-love-x-louis-for-men",
+    "name": "Eternal Love X-Louis for Men",
+    "category": "Perfume",
+    "image": "/images/products/gallery/eternal-love-x-louis-for-men/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/eternal-love-x-louis-for-men/01.webp",
+        "thumb": "/images/products/gallery/eternal-love-x-louis-for-men/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/eternal-love-x-louis-for-men/02.webp",
+        "thumb": "/images/products/gallery/eternal-love-x-louis-for-men/02-thumb.webp",
+        "label": "Editorial hero",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/eternal-love-x-louis-for-men/03.webp",
+        "thumb": "/images/products/gallery/eternal-love-x-louis-for-men/03-thumb.webp",
+        "label": "Carton front",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/eternal-love-x-louis-for-men/04.webp",
+        "thumb": "/images/products/gallery/eternal-love-x-louis-for-men/04-thumb.webp",
+        "label": "Bottle cap detail",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/eternal-love-x-louis-for-men/05.webp",
+        "thumb": "/images/products/gallery/eternal-love-x-louis-for-men/05-thumb.webp",
+        "label": "Carton base corner",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/eternal-love-x-louis-for-men/06.webp",
+        "thumb": "/images/products/gallery/eternal-love-x-louis-for-men/06-thumb.webp",
+        "label": "Carton top",
+        "width": 480,
+        "height": 480
+      }
+    ],
+    "brand": "Eternal Love",
+    "concentration": "Eau de Parfum",
+    "volume": "100 mL",
+    "summary": "A citrus-woody fragrance in an emerald bottle with a gold-tone cap.",
+    "description": "The men's X-Louis Eau de Parfum comes in dark green glass with a rectangular gold-tone cap. The gallery includes the carton and a close-up of the bottle cap.",
+    "reference": "https://eternalloveparfums.com/products/el-x-louis-men-edp"
+  },
+  {
+    "id": "eternal-love-x-louis-for-women",
+    "name": "Eternal Love X-Louis for Women",
+    "category": "Perfume",
+    "image": "/images/products/gallery/eternal-love-x-louis-for-women/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/eternal-love-x-louis-for-women/01.webp",
+        "thumb": "/images/products/gallery/eternal-love-x-louis-for-women/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/eternal-love-x-louis-for-women/02.webp",
+        "thumb": "/images/products/gallery/eternal-love-x-louis-for-women/02-thumb.webp",
+        "label": "Editorial hero",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/eternal-love-x-louis-for-women/03.webp",
+        "thumb": "/images/products/gallery/eternal-love-x-louis-for-women/03-thumb.webp",
+        "label": "Carton front",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/eternal-love-x-louis-for-women/04.webp",
+        "thumb": "/images/products/gallery/eternal-love-x-louis-for-women/04-thumb.webp",
+        "label": "Bottle cap detail",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/eternal-love-x-louis-for-women/05.webp",
+        "thumb": "/images/products/gallery/eternal-love-x-louis-for-women/05-thumb.webp",
+        "label": "Carton base corner",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/eternal-love-x-louis-for-women/06.webp",
+        "thumb": "/images/products/gallery/eternal-love-x-louis-for-women/06-thumb.webp",
+        "label": "Carton top",
+        "width": 480,
+        "height": 480
+      }
+    ],
+    "brand": "Eternal Love",
+    "concentration": "Eau de Parfum",
+    "volume": "100 mL",
+    "summary": "Green glass with a bright lime cap.",
+    "description": "The women's X-Louis Eau de Parfum comes in vivid green glass with a lime-colored cap. This is the women's edition, not the men's gold-cap version.",
+    "reference": "https://eternalloveparfums.com/products/el-x-louis-women-edp"
+  },
+  {
+    "id": "havoc-perfume-spray",
+    "name": "Havoc Perfume Spray",
+    "category": "Perfume",
+    "image": "/images/products/gallery/havoc-perfume-spray/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/havoc-perfume-spray/01.webp",
+        "thumb": "/images/products/gallery/havoc-perfume-spray/01-thumb.webp",
+        "label": "White studio carton",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/havoc-perfume-spray/02.webp",
+        "thumb": "/images/products/gallery/havoc-perfume-spray/02-thumb.webp",
+        "label": "Editorial carton",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/havoc-perfume-spray/03.webp",
+        "thumb": "/images/products/gallery/havoc-perfume-spray/03-thumb.webp",
+        "label": "Carton front",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/havoc-perfume-spray/04.webp",
+        "thumb": "/images/products/gallery/havoc-perfume-spray/04-thumb.webp",
+        "label": "Flammability mark detail",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/havoc-perfume-spray/05.webp",
+        "thumb": "/images/products/gallery/havoc-perfume-spray/05-thumb.webp",
+        "label": "Lower seam and maker’s mark",
+        "width": 480,
+        "height": 229
+      },
+      {
+        "src": "/images/products/gallery/havoc-perfume-spray/06.webp",
+        "thumb": "/images/products/gallery/havoc-perfume-spray/06-thumb.webp",
+        "label": "Silver top flap",
+        "width": 480,
+        "height": 480
+      }
+    ],
+    "brand": "Havoc",
+    "concentration": "Perfume Spray",
+    "volume": "75 mL",
+    "summary": "Silver 75 mL atomiseur in the black-flower carton.",
+    "description": "This is the 75 mL Havoc Perfume Spray in its silver carton. The gallery shows the original packaging artwork and carton details."
   },
   {
     "id": "jacques-bogart-one-man-show",
@@ -989,6 +1322,62 @@
     "reference": "https://www.rasasi.com/img/Rasasi%20Catalog.pdf#page=2"
   },
   {
+    "id": "rasasi-royale-blue-pour-homme",
+    "name": "Rasasi Royale Blue Pour Homme",
+    "category": "Perfume",
+    "image": "/images/products/gallery/rasasi-royale-blue-pour-homme/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/rasasi-royale-blue-pour-homme/01.webp",
+        "thumb": "/images/products/gallery/rasasi-royale-blue-pour-homme/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/rasasi-royale-blue-pour-homme/02.webp",
+        "thumb": "/images/products/gallery/rasasi-royale-blue-pour-homme/02-thumb.webp",
+        "label": "Editorial hero",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/rasasi-royale-blue-pour-homme/03.webp",
+        "thumb": "/images/products/gallery/rasasi-royale-blue-pour-homme/03-thumb.webp",
+        "label": "Carton front",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/rasasi-royale-blue-pour-homme/04.webp",
+        "thumb": "/images/products/gallery/rasasi-royale-blue-pour-homme/04-thumb.webp",
+        "label": "Rear brand detail",
+        "width": 480,
+        "height": 160
+      },
+      {
+        "src": "/images/products/gallery/rasasi-royale-blue-pour-homme/05.webp",
+        "thumb": "/images/products/gallery/rasasi-royale-blue-pour-homme/05-thumb.webp",
+        "label": "Carton base print",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "src": "/images/products/gallery/rasasi-royale-blue-pour-homme/06.webp",
+        "thumb": "/images/products/gallery/rasasi-royale-blue-pour-homme/06-thumb.webp",
+        "label": "Bottle cap detail",
+        "width": 480,
+        "height": 480
+      }
+    ],
+    "brand": "Rasasi",
+    "concentration": "Eau de Parfum",
+    "volume": "75 mL",
+    "summary": "A pale blue bottle with a sculpted silver-tone collar.",
+    "description": "Royale Blue Pour Homme is Rasasi’s 75 mL Eau de Parfum. Its blue carton is paired with a sculpted silver-tone collar and rounded translucent blue cap.",
+    "reference": "https://store.rasasi.com.sa/en/pdrnlne/p269748749"
+  },
+  {
     "id": "remy-marquis-marquis",
     "name": "Remy Marquis Marquis",
     "category": "Perfume",
@@ -1164,6 +1553,61 @@
       "Benzoin",
       "Musk"
     ]
+  },
+  {
+    "id": "roger-and-gallet-open-gold",
+    "name": "Roger & Gallet Open Gold",
+    "category": "Perfume",
+    "image": "/images/products/gallery/roger-and-gallet-open-gold/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/roger-and-gallet-open-gold/01.webp",
+        "thumb": "/images/products/gallery/roger-and-gallet-open-gold/01-thumb.webp",
+        "label": "White studio carton",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/roger-and-gallet-open-gold/02.webp",
+        "thumb": "/images/products/gallery/roger-and-gallet-open-gold/02-thumb.webp",
+        "label": "Editorial carton",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/roger-and-gallet-open-gold/03.webp",
+        "thumb": "/images/products/gallery/roger-and-gallet-open-gold/03-thumb.webp",
+        "label": "Carton front",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/roger-and-gallet-open-gold/04.webp",
+        "thumb": "/images/products/gallery/roger-and-gallet-open-gold/04-thumb.webp",
+        "label": "Rear panel detail",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "/images/products/gallery/roger-and-gallet-open-gold/05.webp",
+        "thumb": "/images/products/gallery/roger-and-gallet-open-gold/05-thumb.webp",
+        "label": "Top closure seam",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "/images/products/gallery/roger-and-gallet-open-gold/06.webp",
+        "thumb": "/images/products/gallery/roger-and-gallet-open-gold/06-thumb.webp",
+        "label": "Carton base symbols",
+        "width": 480,
+        "height": 208
+      }
+    ],
+    "brand": "Roger & Gallet",
+    "concentration": "Eau de Toilette",
+    "volume": "100 mL",
+    "summary": "Open Gold in its gold-foil presentation carton.",
+    "description": "Roger & Gallet Open Gold is a 100 mL Eau de Toilette natural spray. The gallery focuses on its reflective gold carton and package details."
   },
   {
     "id": "royal-mirage-original",
