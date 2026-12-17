@@ -39,8 +39,8 @@ function FacebookIcon({ className = "w-4 h-4" }) {
 
 export default function Footer() {
   return (
-    <footer className="bg-[#862f46] text-[#f2e8d8] mt-16">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+    <footer className="bg-[#862f46] text-[#f2e8d8] mt-12 sm:mt-16">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
         {/* Brand */}
         <div className="md:col-span-1">
           <img

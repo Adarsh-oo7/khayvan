@@ -26,8 +26,8 @@ export default function ShopCatalog({ products }) {
     <>
       <section aria-labelledby={`${prefix}-title`} className="mb-6 rounded-md border border-[#862f46]/15 bg-white p-4 sm:p-5">
         <h2 id={`${prefix}-title`} className="font-serif text-lg font-semibold text-[#351a24]">Find a product</h2>
-        <div className="mt-3 grid gap-3 sm:grid-cols-[2fr_1fr_1fr] sm:items-end">
-          <label className="text-xs font-semibold text-[#351a24]">
+        <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr] lg:items-end">
+          <label className="text-xs font-semibold text-[#351a24] sm:col-span-2 lg:col-span-1">
             Search
             <input type="search" className={fieldClass} value={query}
               placeholder="Name, brand or product type" onChange={(event) => setQuery(event.target.value)} />
@@ -59,7 +59,7 @@ export default function ShopCatalog({ products }) {
         </div>
       </section>
       {shown.length ? (
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4">
           {shown.map((product) => <ProductCard key={product.id} product={product} studioPhoto={product.studioPhoto} showFullImage showBuy />)}
         </div>
       ) : (

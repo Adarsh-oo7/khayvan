@@ -23,13 +23,13 @@ export default function ProductCard({ product, studioPhoto, showFullImage = fals
           style={edgeBlend ? { maskImage: edgeBlend } : undefined}
           className={`relative block h-full w-full ${studioPhoto && !showFullImage ? "object-cover motion-safe:transition-transform motion-safe:duration-300 motion-safe:hover:scale-[1.03]" : "object-contain"}`} />
       </Link>
-      <div className="flex flex-1 flex-col p-5">
+      <div className="flex flex-1 flex-col p-4 sm:p-5">
         <p className="mb-1 text-[11px] uppercase tracking-[0.18em] text-[#862f46]">
           {[product.concentration || product.brand || product.category, product.volume].filter(Boolean).join(" · ")}
         </p>
-        <h3 className="mb-1.5 font-serif text-xl font-medium tracking-wide text-[#351a24]">{product.name}</h3>
+        <h3 className="mb-1.5 break-words font-serif text-lg font-medium tracking-wide text-[#351a24] sm:text-xl">{product.name}</h3>
         {product.summary && <p className="mb-3 text-sm leading-relaxed text-[#351a24]/75">{product.summary}</p>}
-        <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-2">
+        <div className="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
           <Link href={href} className="text-sm font-semibold text-[#862f46] hover:underline">
             View details &amp; photos <span className="sr-only">of {product.name}</span>
           </Link>

@@ -20,7 +20,7 @@ export default function PerfumeGallery({ name, images }) {
         </figcaption>
       </figure>
       <div role="group" aria-label="Choose a product photo"
-        className="grid grid-cols-3 content-start gap-2 sm:gap-3">
+        className="grid grid-cols-3 content-start gap-2 sm:grid-cols-6 sm:gap-3 lg:grid-cols-3">
         {images.map((image, index) => (
           <button type="button" key={image.src} aria-pressed={index === selected}
             onClick={() => setSelected(index)} aria-label={`View photo ${index + 1}: ${image.label}`}
