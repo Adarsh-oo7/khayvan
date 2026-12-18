@@ -1,5 +1,830 @@
 [
   {
+    "id": "nivea-men-fresh-active-72h-roll-on-50ml",
+    "name": "NIVEA MEN Fresh Active 72H Anti-Perspirant Roll-On",
+    "brand": "NIVEA MEN",
+    "category": "Deodorant",
+    "concentration": "",
+    "volume": "50 mL",
+    "summary": "Fresh Active roll-on in the 72H-labelled 50 mL pack.",
+    "description": "Fresh Active roll-on in the 72H-labelled 50 mL pack.",
+    "image": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/01-thumb.webp",
+        "label": "White studio view",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/02-thumb.webp",
+        "label": "Blue studio view",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/03-thumb.webp",
+        "label": "Front three-quarter view",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/04-thumb.webp",
+        "label": "Front cap label",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/05-thumb.webp",
+        "label": "Front artwork",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/nivea-men-fresh-active-72h-roll-on-50ml/06-thumb.webp",
+        "label": "Rear cap and glass shoulder",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "ajmal-dakhoon-almas-200g",
+    "name": "Ajmal Dakhoon Almas",
+    "brand": "Ajmal",
+    "category": "Incense",
+    "concentration": "",
+    "volume": "200 g",
+    "summary": "Dakhoon Almas incense in the cobalt-blue lidded box.",
+    "description": "Dakhoon Almas incense in the cobalt-blue lidded box.",
+    "image": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/02-thumb.webp",
+        "label": "Cobalt studio",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/03-thumb.webp",
+        "label": "Lid front",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/04-thumb.webp",
+        "label": "Long edge latch",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/05-thumb.webp",
+        "label": "Short edge",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/ajmal-dakhoon-almas-200g/06-thumb.webp",
+        "label": "Lid print detail",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "ajmal-mizyaan-concentrated-perfume-14ml",
+    "name": "Ajmal Mizyaan Concentrated Perfume",
+    "brand": "Ajmal",
+    "category": "Perfume",
+    "concentration": "Concentrated perfume",
+    "volume": "14 mL",
+    "summary": "Mizyaan concentrated perfume in the 14 mL bottle and carton.",
+    "description": "Mizyaan concentrated perfume in the 14 mL bottle and carton.",
+    "image": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/02-thumb.webp",
+        "label": "Styled bottle",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/03-thumb.webp",
+        "label": "Cap detail",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/04-thumb.webp",
+        "label": "Bottle waist detail",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/05-thumb.webp",
+        "label": "Carton side",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/ajmal-mizyaan-concentrated-perfume-14ml/06-thumb.webp",
+        "label": "Carton end",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "arabiyat-elham-perfume-oil-12ml",
+    "name": "Arabiyat Elham Concentrated Perfume Oil",
+    "brand": "Arabiyat",
+    "category": "Perfume",
+    "concentration": "Concentrated perfume oil",
+    "volume": "12 mL",
+    "summary": "Elham concentrated perfume oil in the 12 mL bottle and carton, distinct from the 100 mL version.",
+    "description": "Elham concentrated perfume oil in the 12 mL bottle and carton, distinct from the 100 mL version.",
+    "image": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/02-thumb.webp",
+        "label": "Styled bottle",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/03-thumb.webp",
+        "label": "Cap detail",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/04-thumb.webp",
+        "label": "Carton side",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/05-thumb.webp",
+        "label": "Carton end",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-elham-perfume-oil-12ml/06-thumb.webp",
+        "label": "Bottle label detail",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "arabiyat-jawharat-al-hayat-perfume-oil-12ml",
+    "name": "Arabiyat Jawharat Al Hayat Concentrated Perfume Oil",
+    "brand": "Arabiyat",
+    "category": "Perfume",
+    "concentration": "Concentrated perfume oil",
+    "volume": "12 mL",
+    "summary": "Jawharat Al Hayat in the 12 mL concentrated perfume oil format.",
+    "description": "Jawharat Al Hayat in the 12 mL concentrated perfume oil format.",
+    "image": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/02-thumb.webp",
+        "label": "Styled bottle",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/03-thumb.webp",
+        "label": "Cap detail",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/04-thumb.webp",
+        "label": "Carton side",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/05-thumb.webp",
+        "label": "Carton end",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-jawharat-al-hayat-perfume-oil-12ml/06-thumb.webp",
+        "label": "Rear label detail",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "arabiyat-lamsat-harir-perfume-oil-12ml",
+    "name": "Arabiyat Lamsat Harir Concentrated Perfume Oil",
+    "brand": "Arabiyat",
+    "category": "Perfume",
+    "concentration": "Concentrated perfume oil",
+    "volume": "12 mL",
+    "summary": "Lamsat Harir in the 12 mL concentrated perfume oil format. Not the spray or gift set.",
+    "description": "Lamsat Harir in the 12 mL concentrated perfume oil format. Not the spray or gift set.",
+    "image": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/02-thumb.webp",
+        "label": "Styled bottle",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/03-thumb.webp",
+        "label": "Cap detail",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/04-thumb.webp",
+        "label": "Carton side",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/05-thumb.webp",
+        "label": "Carton end",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-lamsat-harir-perfume-oil-12ml/06-thumb.webp",
+        "label": "Rear label detail",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "arabiyat-zuhur-lak-perfume-oil-12ml",
+    "name": "Arabiyat Zuhur Lak Concentrated Perfume Oil",
+    "brand": "Arabiyat",
+    "category": "Perfume",
+    "concentration": "Concentrated perfume oil",
+    "volume": "12 mL",
+    "summary": "Zuhur Lak concentrated perfume oil in the 12 mL bottle and matching carton.",
+    "description": "Zuhur Lak concentrated perfume oil in the 12 mL bottle and matching carton.",
+    "image": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/01-thumb.webp",
+        "label": "Bottle and carton",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/02-thumb.webp",
+        "label": "Angle alternative",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/03-thumb.webp",
+        "label": "Bottle front",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/04-thumb.webp",
+        "label": "Carton front",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/05-thumb.webp",
+        "label": "Carton logo end",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/arabiyat-zuhur-lak-perfume-oil-12ml/06-thumb.webp",
+        "label": "Cap detail",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "deep-heat-rub-100g",
+    "name": "Deep Heat Rub",
+    "brand": "Deep Heat",
+    "category": "Topical Care",
+    "concentration": "",
+    "volume": "100 g",
+    "summary": "Deep Heat Rub in the 100 g tube and carton.",
+    "description": "Deep Heat Rub in the 100 g tube and carton.",
+    "image": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/01-thumb.webp",
+        "label": "Studio hero",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/02-thumb.webp",
+        "label": "Warm studio",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/03-thumb.webp",
+        "label": "Tube front",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/04-thumb.webp",
+        "label": "Carton english front",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/05-thumb.webp",
+        "label": "Ribbed cap close up",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/deep-heat-rub-100g/06-thumb.webp",
+        "label": "Carton logo end",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml",
+    "name": "Dr. Rashel Beauty Elixirs Vitamin C Face Wash",
+    "brand": "Dr. Rashel",
+    "category": "Face Wash",
+    "concentration": "",
+    "volume": "100 mL",
+    "summary": "Vitamin C face wash from the Beauty Elixirs range, in the 100 mL tube.",
+    "description": "Vitamin C face wash from the Beauty Elixirs range, in the 100 mL tube.",
+    "image": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/01-thumb.webp",
+        "label": "White",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/02-thumb.webp",
+        "label": "Three quarter",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/03-thumb.webp",
+        "label": "Rear crimp detail",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/04-thumb.webp",
+        "label": "Product name",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/05-thumb.webp",
+        "label": "Cap macro",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/dr-rashel-beauty-elixirs-vitamin-c-face-wash-100ml/06-thumb.webp",
+        "label": "Flatlay",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "gold-silver-mabkhara-red-emblem",
+    "name": "Gold and Silver Mabkhara with Red Emblem",
+    "brand": "",
+    "category": "Incense Burner",
+    "concentration": "",
+    "volume": "",
+    "summary": "Decorative mabkhara with a red palm emblem, pedestal base and scalloped rim.",
+    "description": "Decorative mabkhara with a red palm emblem, pedestal base and scalloped rim.",
+    "image": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/02-thumb.webp",
+        "label": "Burgundy studio",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/03-thumb.webp",
+        "label": "Three quarter",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/04-thumb.webp",
+        "label": "Red palm emblem",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/05-thumb.webp",
+        "label": "Pedestal detail",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/gold-silver-mabkhara-red-emblem/06-thumb.webp",
+        "label": "Scalloped rim detail",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "moov-rapid-relief-cream-100g",
+    "name": "Moov Rapid Relief Cream",
+    "brand": "Moov",
+    "category": "Topical Care",
+    "concentration": "",
+    "volume": "100 g",
+    "summary": "Moov Rapid Relief Cream in the 100 g tube and carton.",
+    "description": "Moov Rapid Relief Cream in the 100 g tube and carton.",
+    "image": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/02-thumb.webp",
+        "label": "Styled studio",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/03-thumb.webp",
+        "label": "Carton front english",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/04-thumb.webp",
+        "label": "Carton front arabic",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/05-thumb.webp",
+        "label": "Cap detail",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/moov-rapid-relief-cream-100g/06-thumb.webp",
+        "label": "Tube front",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "omega-pain-killer-liniment-120ml",
+    "name": "Omega Pain Killer Liniment",
+    "brand": "Omega",
+    "category": "Topical Care",
+    "concentration": "",
+    "volume": "120 mL",
+    "summary": "Omega Pain Killer Liniment in the 120 mL bottle and carton.",
+    "description": "Omega Pain Killer Liniment in the 120 mL bottle and carton.",
+    "image": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/01-thumb.webp",
+        "label": "Studio hero",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/02-thumb.webp",
+        "label": "Styled carton",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/03-thumb.webp",
+        "label": "Carton english front",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/04-thumb.webp",
+        "label": "Carton end",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/05-thumb.webp",
+        "label": "Bottle front",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/omega-pain-killer-liniment-120ml/06-thumb.webp",
+        "label": "Cap seal macro",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "rasasi-mukhallat-al-oudh-concentrated-perfume-20ml",
+    "name": "Rasasi Mukhallat Al Oudh Concentrated Perfume",
+    "brand": "Rasasi",
+    "category": "Perfume",
+    "concentration": "Concentrated perfume",
+    "volume": "20 mL",
+    "summary": "Mukhallat Al Oudh in the 20 mL concentrated perfume bottle, not the 100 mL spray.",
+    "description": "Mukhallat Al Oudh in the 20 mL concentrated perfume bottle, not the 100 mL spray.",
+    "image": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/02-thumb.webp",
+        "label": "Styled bottle",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/03-thumb.webp",
+        "label": "Cap detail",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/04-thumb.webp",
+        "label": "Carton english face",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/05-thumb.webp",
+        "label": "Carton arabic face",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/rasasi-mukhallat-al-oudh-concentrated-perfume-20ml/06-thumb.webp",
+        "label": "Bottle base detail",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "supreme-automatic-electric-incense-burner",
+    "name": "Supreme Automatic Electric Incense Burner",
+    "brand": "Supreme",
+    "category": "Incense Burner",
+    "concentration": "",
+    "volume": "",
+    "summary": "The Supreme Automatic electric model, shown with its product carton and close-ups of the handle and trim.",
+    "description": "The Supreme Automatic electric model, shown with its product carton and close-ups of the handle and trim.",
+    "image": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/01-thumb.webp",
+        "label": "White studio hero",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/02-thumb.webp",
+        "label": "Warm studio",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/03-thumb.webp",
+        "label": "Brand carton panel",
+        "width": 1312,
+        "height": 1312
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/04-thumb.webp",
+        "label": "Open handle detail",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/05-thumb.webp",
+        "label": "Heat dial detail",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/supreme-automatic-electric-incense-burner/06-thumb.webp",
+        "label": "Gold trim detail",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
+    "id": "wooden-pyramid-incense-burner",
+    "name": "Wooden Pyramid Incense Burner",
+    "brand": "",
+    "category": "Incense Burner",
+    "concentration": "",
+    "volume": "",
+    "summary": "Pyramid-shaped wooden incense burner with carved vents and a hinged, latched side.",
+    "description": "Pyramid-shaped wooden incense burner with carved vents and a hinged, latched side.",
+    "image": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/01-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/01.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/01-thumb.webp",
+        "label": "White hero",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/02.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/02-thumb.webp",
+        "label": "Editorial",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/03.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/03-thumb.webp",
+        "label": "Side",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/04.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/04-thumb.webp",
+        "label": "Rear",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/05.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/05-thumb.webp",
+        "label": "Carved vents",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "src": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/06.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-18/wooden-pyramid-incense-burner/06-thumb.webp",
+        "label": "Latch detail",
+        "width": 1254,
+        "height": 1254
+      }
+    ]
+  },
+  {
     "id": "arabiyat-al-faris",
     "name": "Arabiyat Al Faris",
     "category": "Perfume",
