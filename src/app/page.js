@@ -15,6 +15,7 @@ export default function HomePage() {
       volume,
       summary,
       image,
+      enquiryOnly,
       gallery,
     }) => ({
       id,
@@ -25,6 +26,7 @@ export default function HomePage() {
       volume,
       summary,
       image,
+      enquiryOnly,
       studioPhoto: gallery[1],
     })
   );

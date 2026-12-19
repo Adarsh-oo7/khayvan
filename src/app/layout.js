@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 export const metadata = {
   title: "KHAYTHUB · The Art of Fragrance | Thalassery",
   description:
-    "Explore the perfume collection at KHAYTHUB by Thweeb in Thalassery, Kerala, with fragrance details and six photos per product.",
+    "Explore the perfume collection at KHAYTHUB by Thweeb in Thalassery, Kerala, with product details and photos.",
   keywords: [
     "Khaythub",
     "khaythub.com",

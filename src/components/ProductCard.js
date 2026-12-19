@@ -19,7 +19,7 @@ export default function ProductCard({ product, studioPhoto, showFullImage = fals
           <span aria-hidden="true" className="pointer-events-none absolute -inset-10 bg-cover bg-center brightness-95 blur-2xl"
             style={{ backgroundImage: `url("${cardPhoto}")` }} />
         )}
-        <img src={cardPhoto} alt={studioPhoto ? `${product.name} studio photograph` : product.name} loading="lazy" decoding="async"
+        <img src={cardPhoto} alt={product.enquiryOnly ? `${product.name} retail box` : studioPhoto ? `${product.name} studio photograph` : product.name} loading="lazy" decoding="async"
           style={edgeBlend ? { maskImage: edgeBlend } : undefined}
           className={`relative block h-full w-full ${studioPhoto && !showFullImage ? "object-cover motion-safe:transition-transform motion-safe:duration-300 motion-safe:hover:scale-[1.03]" : "object-contain"}`} />
       </Link>
@@ -33,7 +33,9 @@ export default function ProductCard({ product, studioPhoto, showFullImage = fals
           <Link href={href} className="text-sm font-semibold text-[#862f46] hover:underline">
             View details &amp; photos <span className="sr-only">of {product.name}</span>
           </Link>
-          {showBuy && <BuyButton name={product.name} />}
+          {product.enquiryOnly ? (
+            <span className="text-xs font-semibold text-[#351a24]/75">Enquiry only</span>
+          ) : showBuy && <BuyButton name={product.name} />}
         </div>
       </div>
     </article>

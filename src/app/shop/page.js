@@ -3,14 +3,14 @@ import ShopCatalog from "@/components/ShopCatalog";
 
 export const metadata = {
   title: "Fragrances, Gift Sets & Personal Care | KHAYTHUB, Thalassery",
-  description: "Browse perfumes, fragrance gift sets and personal care at KHAYTHUB in Thalassery. See product details and six photos for every item.",
+  description: "Browse perfumes, fragrance gift sets and personal care at KHAYTHUB in Thalassery. See product details and photos.",
   alternates: { canonical: "/shop" },
 };
 
 export default function ShopPage() {
   const cover = perfumeGalleries.find((product) => product.id === "arabiyat-jawharat-al-hayat").gallery[1];
-  const products = perfumeGalleries.map(({ id, name, brand, category, concentration, volume, summary, image, gallery }) => ({
-    id, name, brand, category, concentration, volume, summary, image, studioPhoto: gallery[1],
+  const products = perfumeGalleries.map(({ id, name, brand, category, concentration, volume, summary, image, enquiryOnly, gallery }) => ({
+    id, name, brand, category, concentration, volume, summary, image, enquiryOnly, studioPhoto: gallery[1],
   }));
 
   return (

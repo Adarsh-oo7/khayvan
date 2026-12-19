@@ -1,5 +1,47 @@
 [
   {
+    "id": "supreme-deluxe-electric-incense-burner",
+    "name": "Supreme Deluxe Electric Incense Burner",
+    "brand": "Supreme",
+    "category": "Incense Burner",
+    "concentration": "",
+    "volume": "",
+    "summary": "Enquiry only. Packaging photo; the burner and plug are not shown out of the box.",
+    "description": "Supreme Deluxe electric incense burner. The photo shows the retail box, not the unit inside. Enquire to confirm availability, the plug type and what comes in the box.",
+    "enquiryOnly": true,
+    "image": "/images/products/gallery/catalog-2026-12-19/supreme-deluxe-electric-incense-burner/box-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-19/supreme-deluxe-electric-incense-burner/box.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-19/supreme-deluxe-electric-incense-burner/box-thumb.webp",
+        "label": "Retail box front (packaging only)",
+        "width": 960,
+        "height": 1280
+      }
+    ]
+  },
+  {
+    "id": "supreme-special-electric-incense-burner",
+    "name": "Supreme Special Electric Incense Burner",
+    "brand": "Supreme",
+    "category": "Incense Burner",
+    "concentration": "",
+    "volume": "",
+    "summary": "Enquiry only. Packaging photo; the burner and plug are not shown out of the box.",
+    "description": "Supreme Special electric incense burner. The photo shows the retail box, not the unit inside. Enquire to confirm availability, the plug type and what comes in the box.",
+    "enquiryOnly": true,
+    "image": "/images/products/gallery/catalog-2026-12-19/supreme-special-electric-incense-burner/box-thumb.webp",
+    "gallery": [
+      {
+        "src": "/images/products/gallery/catalog-2026-12-19/supreme-special-electric-incense-burner/box.webp",
+        "thumb": "/images/products/gallery/catalog-2026-12-19/supreme-special-electric-incense-burner/box-thumb.webp",
+        "label": "Retail box front (packaging only)",
+        "width": 960,
+        "height": 1280
+      }
+    ]
+  },
+  {
     "id": "gold-medal-medicated-oil-no-3-3ml",
     "name": "Gold Medal Medicated Oil No. 3",
     "brand": "Gold Medal",
